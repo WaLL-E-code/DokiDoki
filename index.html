@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+    <title>Doki Doki Rhythm Club</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              'ddlc-pink': '#ffb7c5',
+              'ddlc-hot-pink': '#ff6b9d',
+              'ddlc-dark-pink': '#e24e83',
+              'ddlc-bg': '#fffbf0',
+              'ddlc-brown': '#5b2b2b',
+              'ddlc-blue': '#bbdbf3',
+            },
+            fontFamily: {
+              'fredoka': ['Fredoka', 'sans-serif'],
+            }
+          }
+        }
+      }
+    </script>
+    <style>
+      html, body {
+        margin: 0;
+        padding: 0;
+        overflow: hidden;
+        height: 100vh;
+        width: 100vw;
+        background-color: #ffe6eb;
+        background-image: radial-gradient(#ffb7c5 4px, transparent 4px);
+        background-size: 40px 40px;
+        position: fixed;
+      }
+      #root {
+        height: 100%;
+        width: 100%;
+      }
+      /* Custom stroke utility for the logo */
+      .text-stroke-white {
+        -webkit-text-stroke: 8px white;
+        paint-order: stroke fill;
+      }
+      .text-stroke-sm-white {
+        -webkit-text-stroke: 4px white;
+        paint-order: stroke fill;
+      }
+      
+      @keyframes float {
+        0%, 100% { transform: translateY(0); }
+        50% { transform: translateY(-10px); }
+      }
+      .animate-float {
+        animation: float 3s ease-in-out infinite;
+      }
+    </style>
+
+  <script type="importmap">
+{
+  "imports": {
+    "react": "https://esm.sh/react@^19.2.3",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.3/",
+    "react/": "https://esm.sh/react@^19.2.3/",
+    "lucide-react": "https://esm.sh/lucide-react@^0.561.0"
+  }
+}
+</script>
+  <script type="module" crossorigin src="/DokiDoki/assets/index-BSZ2X6cy.js"></script>
+  <link rel="stylesheet" crossorigin href="/DokiDoki/assets/index-C6G_3qQV.css">
+</head>
+  <body>
+    <div id="root"></div>
+</body>
+</html>
